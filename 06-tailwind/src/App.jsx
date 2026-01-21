@@ -10,4 +10,4 @@ const App = () => {
 }
 
 export default App
-// yo folder xw ma tailwindcss lai import garnu parxw so teska lagi hamile vite.config.js ma chage garnu parxw from tailwindcss bhanne website bata  yetti ho aru baki code mai hunxw lw keep watching bruhb     
+// yo folder xw maa tadilwindcss lai import garnu parxw so teska lagi hamile vite.config.js ma chage garnu parxw from tailwindcss bhanne website bata  yetti ho aru baki code mai hunxw lw keep watching bruhb     
