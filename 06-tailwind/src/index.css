@@ -1,0 +1,19 @@
+/* *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+  color: #fff;
+
+}
+html,body{
+  height: 100%;
+  width: 100%;  
+}
+body{
+  background-color: #111;
+} */
+
+/* aba yo boilerplate ko kam xoinw  aba hamle sidhai yo paste garxam */
+
+@import "tailwindcss";
