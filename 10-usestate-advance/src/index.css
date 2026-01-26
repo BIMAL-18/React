@@ -65,3 +65,7 @@ button {
   margin: 0 auto;
   padding: 1rem;
 }
+imput,button{
+  padding: 10px;
+  
+}
